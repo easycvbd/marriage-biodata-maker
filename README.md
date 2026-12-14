@@ -1,66 +1,38 @@
-# Marriage Biodata Maker — Easy CV BD | বিয়ের বায়োডাটা মেকার
+# বিয়ের বায়োডাটা মেকার — Marriage Biodata Maker Bangladesh
 
-**Marriage biodata maker for Bangladesh (পাত্র-পাত্রী বায়োডাটা).** Create a beautiful biodata for marriage with Easy CV BD — personal, family, education and partner expectation details, live preview and PDF download. Public demo and guide only; no source code, no copied site code.
+বিয়ের প্রস্তাবে পরিবার সবার আগে বায়োডাটা দেখেই সিদ্ধান্ত নেয়। Easy CV BD-এর **marriage biodata maker** দিয়ে পাত্র বা পাত্রীর জন্য বাংলা অথবা English-এ এক পৃষ্ঠার সুন্দর A4 বায়োডাটা তৈরি করুন — অ্যাকাউন্ট ছাড়াই, মোবাইল থেকেই, মাত্র কয়েক মিনিটে।
 
-**বাংলাদেশের জন্য বিয়ের বায়োডাটা মেকার (পাত্র-পাত্রী বায়োডাটা)।** Easy CV BD দিয়ে ব্যক্তিগত, পারিবারিক, শিক্ষা ও জীবনসঙ্গী প্রত্যাশার বিবরণসহ সুন্দর বিয়ের বায়োডাটা তৈরি করুন — লাইভ প্রিভিউ ও PDF ডাউনলোডসহ। শুধু পাবলিক ডেমো ও গাইড; কোনো সোর্স কোড বা কপি করা কোড নেই।
+👉 **[বিয়ের বায়োডাটা তৈরি করুন](https://easycvbd.com/marriage_biodata.php)**
 
-## Live tool / লাইভ টুল
+## ডিজাইন ও ভাষা
 
-👉 **Use it now / এখনই ব্যবহার করুন: https://easycvbd.com/marriage_biodata.php**
+- **৩টি ডিজাইন** — Royal Gold, Emerald Green ও Traditional Maroon; রং বেছে নেওয়ারও সুযোগ আছে
+- **বাংলা / English** — একই তথ্য দুই ভাষাতেই সাজানো যায়
+- **সাধারণ, ইসলামিক ও হিন্দু** — পরিবারের ধরন অনুযায়ী format
+- **Live preview** — তথ্য লেখার সঙ্গে সঙ্গে A4 পৃষ্ঠায় কেমন দেখাবে তা দেখা যায়
+- **ছবির অপশন** — ছবি দিলে গোল করে কাটা হয়; না দিলে নামের প্রথম অক্ষর দেখায়
 
-Main website / মূল ওয়েবসাইট: https://easycvbd.com/
+## চার ধাপে তথ্য সাজানো
 
-## Features (English)
+1. **ব্যক্তিগত** — নাম, জন্ম তারিখ (বয়স auto হিসাব), উচ্চতা-ওজন, রক্তের গ্রুপ, ধর্ম, বৈবাহিক অবস্থা ও জাতীয়তা
+2. **শিক্ষা ও পেশা** — SSC থেকে স্নাতকোত্তর পর্যন্ত ফলাফল, বর্তমান পেশা ও আয়
+3. **পরিবার** — বাবা-মায়ের নাম-পেশা, ভাই-বোন ও পারিবারিক পটভূমি
+4. **পাত্র/পাত্রী ও যোগাযোগ** — জীবনসঙ্গী সম্পর্কে প্রত্যাশা, বর্তমান ও স্থায়ী ঠিকানা, অভিভাবকের মোবাইল/WhatsApp
 
-- Biodata format for patro (groom) and patri (bride)
-- Personal, family, education and profession sections
-- Partner expectation section
-- Photo option and live preview
-- Download print-ready PDF to share
-- Works on mobile and computer
+শেষে **PDF download** করে পরিবার বা ঘটকের কাছে সহজে শেয়ার করা যায়; HD print অপশনও রয়েছে।
 
-## ফিচারসমূহ (বাংলা)
+## ভালো বায়োডাটার টিপস
 
-- পাত্র ও পাত্রী — দুজনের জন্যই বায়োডাটা ফরম্যাট
-- ব্যক্তিগত, পারিবারিক, শিক্ষা ও পেশা সেকশন
-- জীবনসঙ্গী প্রত্যাশা সেকশন
-- ছবির অপশন ও লাইভ প্রিভিউ
-- শেয়ার করার জন্য প্রিন্ট-রেডি PDF ডাউনলোড
-- মোবাইল ও কম্পিউটারে চলে
+সব তথ্য সত্য ও হালনাগাদ দিন, পরিষ্কার ছবি ব্যবহার করুন, এক পৃষ্ঠায় রাখুন এবং যোগাযোগের নম্বরটি সচল রাখুন — এই চারটি বিষয়ই প্রস্তাব পাওয়ার সম্ভাবনা বাড়ায়।
 
-## How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. Open the live marriage biodata maker. / লাইভ বিয়ের বায়োডাটা মেকার খুলুন।
-2. Fill personal and family details. / ব্যক্তিগত ও পারিবারিক তথ্য পূরণ করুন।
-3. Preview the biodata. / বায়োডাটা প্রিভিউ দেখুন।
-4. Download PDF and share. / PDF ডাউনলোড করে শেয়ার করুন।
+**পাত্র ও পাত্রী দুজনের জন্যই হবে?**
+হ্যাঁ, শুরুতেই পাত্র বা পাত্রী বেছে নিলে সেই অনুযায়ী বায়োডাটা সাজে।
 
-## Screenshot / স্ক্রিনশট
+**ছবি ছাড়া বায়োডাটা হবে?**
+হবে — ছবির বদলে নামের প্রথম অক্ষর সুন্দরভাবে দেখানো হয়।
 
-Screenshot placeholder: live tool is on the page above. No screenshot file or source code is included here.
+---
 
-স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরের পেজে আছে। এখানে কোনো স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
-
-## Keywords / কিওয়ার্ড
-
-marriage biodata maker, biodata for marriage bangladesh, patro patri biodata, marriage biodata format, বিয়ের বায়োডাটা মেকার, পাত্র পাত্রী বায়োডাটা, বিয়ের বায়োডাটা ফরম্যাট, বিবাহ বায়োডাটা, easycvbd, easy cv bd
-
-## FAQ (English)
-
-**What should a marriage biodata include?** Personal details, family background, education, profession and partner expectations.
-
-**For groom and bride both?** Yes, patro and patri biodata both.
-
-**Can I download a PDF?** Yes, to share with family/matchmakers.
-
-**Source code in this repo?** No, demo/SEO guide only.
-
-## সাধারণ প্রশ্ন (বাংলা)
-
-**বিয়ের বায়োডাটায় কী কী থাকবে?** ব্যক্তিগত তথ্য, পারিবারিক পটভূমি, শিক্ষা, পেশা ও জীবনসঙ্গী প্রত্যাশা।
-
-**পাত্র-পাত্রী দুজনের জন্যই কি?** হ্যাঁ, পাত্র ও পাত্রী দুজনের বায়োডাটাই।
-
-**PDF ডাউনলোড করা যাবে কি?** হ্যাঁ, পরিবার/ঘটকের সাথে শেয়ার করার জন্য।
-
-**এই রিপোতে সোর্স কোড আছে কি?** না, শুধু ডেমো/SEO গাইড।
+*Easy CV BD — বিয়ের বায়োডাটা, CV ও career tools: [easycvbd.com](https://easycvbd.com/)*
